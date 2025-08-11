@@ -94,11 +94,13 @@ p{
     width: 40%;
 }
 .main-footer{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
+   
        background-color: black;
-       text color: white;
+       color: white;
+        background-size: cover;
+  height:100px;
+  color:white;
+    text-align:center;
 }
 .blog-container{
    width:60%;
@@ -115,3 +117,20 @@ p{
 border-bottom:1px solid green;
 margin-bottom: 20px;
 }
+.about-container{
+    text-align: center;
+  
+}
+.about-flex{
+    display: flex;
+    gap:10px;
+    flex-direction: row;
+justify-content: space-evenly;
+
+}
+ .flex-container-row-evenly{
+    display: flex;
+    gap:5px
+    flex-direction: row;
+    justify-content: space-evenly;
+    
